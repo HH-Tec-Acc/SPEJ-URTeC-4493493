@@ -90,7 +90,6 @@ PROPS
 -- Copyright (C) Rock Flow Dynamics 2005-2026.
 -- All rights reserved.
 
-
 PVTO
 -- gor                  pressure              fvf                viscosity
    0.09123454470879469    300                 1.0913756236954875 0.6643628456086249
@@ -1907,11 +1906,6 @@ DENSITY
    50.34    62.37    0.0599  /
 
 
-PVTOPTS
- B1 BMU1 5* QB1 QBMU1 /
-
-
-
 SGOF
 0	0	1.000000000000000                                     0
 0.050000000000000	0	0.840277777777778                     0
@@ -2108,7 +2102,6 @@ WELSPECS
 
 COMPDAT
 -- wname  iw  jw  kw1  kw2  status  filt.tbl  pi  diameter  Kh  skin  D-factor  direction  r0  
--- 'PROD' 1 1 1 1 OPEN 2* 0.032 1* 0 1* X /
  'PROD' 1 1 1 1 OPEN 2* 0.155 1* 0 1* X /
 /
 
