@@ -5,8 +5,6 @@
 ----------------
 RUNSPEC
 ----------------
-
-
 TITLE
  TEST
 
@@ -2078,20 +2076,11 @@ FWPT
 FGOR
 FOGR
 
-
-RPTONLY
-
 ----------------
 SCHEDULE
 ----------------
 
-
-RPTSCHED
- 'WELLS=2' 'SUMMARY=2' 'fip=3' 'RESTART=1' 'WELSPECS' 'CPU=2' /
-
-
 RPTRST
--- mnemonics  
   BASIC=2 /
 /
 
